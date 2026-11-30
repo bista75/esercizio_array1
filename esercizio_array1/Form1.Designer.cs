@@ -72,11 +72,14 @@
             // 
             // lst_risultati
             // 
+            this.lst_risultati.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
             this.lst_risultati.FormattingEnabled = true;
+            this.lst_risultati.ItemHeight = 20;
             this.lst_risultati.Location = new System.Drawing.Point(31, 231);
             this.lst_risultati.Name = "lst_risultati";
-            this.lst_risultati.Size = new System.Drawing.Size(392, 238);
+            this.lst_risultati.Size = new System.Drawing.Size(392, 224);
             this.lst_risultati.TabIndex = 3;
+            this.lst_risultati.SelectedIndexChanged += new System.EventHandler(this.lst_risultati_SelectedIndexChanged);
             // 
             // txt_n1
             // 

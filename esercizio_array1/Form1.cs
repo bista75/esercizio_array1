@@ -204,5 +204,10 @@ namespace esercizio_array1
 
             btn_n6.Enabled = false;
         }
+
+        private void lst_risultati_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
