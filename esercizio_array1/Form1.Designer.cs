@@ -35,7 +35,7 @@
             this.txt_n1 = new System.Windows.Forms.TextBox();
             this.btn_n1 = new System.Windows.Forms.Button();
             this.btn_n2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
+            this.btn_n3 = new System.Windows.Forms.Button();
             this.btn_n4 = new System.Windows.Forms.Button();
             this.btn_n5 = new System.Windows.Forms.Button();
             this.btn_n6 = new System.Windows.Forms.Button();
@@ -112,17 +112,17 @@
             this.btn_n2.UseVisualStyleBackColor = false;
             this.btn_n2.Click += new System.EventHandler(this.btn_n2_Click);
             // 
-            // button3
+            // btn_n3
             // 
-            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
-            this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(446, 367);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(90, 50);
-            this.button3.TabIndex = 7;
-            this.button3.Text = "vedi nomi con conto negativo";
-            this.button3.UseVisualStyleBackColor = false;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
+            this.btn_n3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+            this.btn_n3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_n3.Location = new System.Drawing.Point(446, 367);
+            this.btn_n3.Name = "btn_n3";
+            this.btn_n3.Size = new System.Drawing.Size(90, 50);
+            this.btn_n3.TabIndex = 7;
+            this.btn_n3.Text = "vedi nomi con conto negativo";
+            this.btn_n3.UseVisualStyleBackColor = false;
+            this.btn_n3.Click += new System.EventHandler(this.button3_Click);
             // 
             // btn_n4
             // 
@@ -224,7 +224,7 @@
             this.Controls.Add(this.btn_n6);
             this.Controls.Add(this.btn_n5);
             this.Controls.Add(this.btn_n4);
-            this.Controls.Add(this.button3);
+            this.Controls.Add(this.btn_n3);
             this.Controls.Add(this.btn_n2);
             this.Controls.Add(this.btn_n1);
             this.Controls.Add(this.txt_n1);
@@ -248,7 +248,7 @@
         private System.Windows.Forms.TextBox txt_n1;
         private System.Windows.Forms.Button btn_n1;
         private System.Windows.Forms.Button btn_n2;
-        private System.Windows.Forms.Button button3;
+        private System.Windows.Forms.Button btn_n3;
         private System.Windows.Forms.Button btn_n4;
         private System.Windows.Forms.Button btn_n5;
         private System.Windows.Forms.Button btn_n6;

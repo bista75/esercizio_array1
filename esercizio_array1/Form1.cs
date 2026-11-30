@@ -121,7 +121,7 @@ namespace esercizio_array1
 
             }
 
-
+            btn_n3.Enabled = false;
 
         }
 
@@ -146,7 +146,7 @@ namespace esercizio_array1
 
             lst_risultati.Items.Add(nomi[indicemax]);
 
-
+            btn_n4.Enabled = false;
         }
 
         private void btn_n5_Click(object sender, EventArgs e)
@@ -164,12 +164,45 @@ namespace esercizio_array1
             }
             media = (float) totale / saldi.Length;
             lst_risultati.Items.Add(media);
+            btn_n5.Enabled = false;
 
         }
 
         private void btn_n6_Click(object sender, EventArgs e)
         {
+            double[] saldi = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            string[] nomi = { "Rossi ", "Bianchi", "Belli ", "Dotti", "Merli ", "Zeri", "Botti " };
+            string[] conti = { "11264", "99780", "00342", "03419", "34562", "09887", "02341" };
+            string[] nomiCopia = (string[])nomi.Clone();
+            double[] saldiCopia = (double[])saldi.Clone();
 
+            // 2. Ordinamento (Bubble Sort / ordinamento ingenuo) per saldo crescente
+            for (int i = 0; i < saldiCopia.Length - 1; i++)
+            {
+                for (int j = i + 1; j < saldiCopia.Length; j++)
+                {
+                    if (saldiCopia[i] > saldiCopia[j])
+                    {
+                        // Scambio il saldo
+                        double tempSaldo = saldiCopia[i];
+                        saldiCopia[i] = saldiCopia[j];
+                        saldiCopia[j] = tempSaldo;
+
+                        // Scambio anche il nome corrispondente!
+                        string tempNome = nomiCopia[i];
+                        nomiCopia[i] = nomiCopia[j];
+                        nomiCopia[j] = tempNome;
+                    }
+                }
+            }
+
+            // 3. Stampo i cognomi (e nomi) ormai ordinati
+            for (int i = 0; i < nomiCopia.Length; i++)
+            {
+                lst_risultati.Items.Add(nomiCopia[i]);
+            }
+
+            btn_n6.Enabled = false;
         }
     }
 }
