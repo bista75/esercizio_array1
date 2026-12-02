@@ -31,7 +31,6 @@
             this.lst_nomi = new System.Windows.Forms.ListBox();
             this.lst_conti = new System.Windows.Forms.ListBox();
             this.lst_saldi = new System.Windows.Forms.ListBox();
-            this.lst_risultati = new System.Windows.Forms.ListBox();
             this.txt_n1 = new System.Windows.Forms.TextBox();
             this.btn_n1 = new System.Windows.Forms.Button();
             this.btn_n2 = new System.Windows.Forms.Button();
@@ -44,12 +43,13 @@
             this.lbl_n2 = new System.Windows.Forms.Label();
             this.lbl_n3 = new System.Windows.Forms.Label();
             this.btn_n8 = new System.Windows.Forms.Button();
+            this.lst_risultati = new System.Windows.Forms.ListBox();
             this.SuspendLayout();
             // 
             // lst_nomi
             // 
             this.lst_nomi.FormattingEnabled = true;
-            this.lst_nomi.Location = new System.Drawing.Point(96, 78);
+            this.lst_nomi.Location = new System.Drawing.Point(86, 78);
             this.lst_nomi.Name = "lst_nomi";
             this.lst_nomi.Size = new System.Drawing.Size(163, 121);
             this.lst_nomi.TabIndex = 0;
@@ -65,21 +65,10 @@
             // lst_saldi
             // 
             this.lst_saldi.FormattingEnabled = true;
-            this.lst_saldi.Location = new System.Drawing.Point(499, 78);
+            this.lst_saldi.Location = new System.Drawing.Point(509, 78);
             this.lst_saldi.Name = "lst_saldi";
             this.lst_saldi.Size = new System.Drawing.Size(171, 121);
             this.lst_saldi.TabIndex = 2;
-            // 
-            // lst_risultati
-            // 
-            this.lst_risultati.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.lst_risultati.FormattingEnabled = true;
-            this.lst_risultati.ItemHeight = 20;
-            this.lst_risultati.Location = new System.Drawing.Point(31, 231);
-            this.lst_risultati.Name = "lst_risultati";
-            this.lst_risultati.Size = new System.Drawing.Size(392, 224);
-            this.lst_risultati.TabIndex = 3;
-            this.lst_risultati.SelectedIndexChanged += new System.EventHandler(this.lst_risultati_SelectedIndexChanged);
             // 
             // txt_n1
             // 
@@ -213,12 +202,21 @@
             this.btn_n8.UseVisualStyleBackColor = false;
             this.btn_n8.Click += new System.EventHandler(this.btn_n8_Click);
             // 
+            // lst_risultati
+            // 
+            this.lst_risultati.FormattingEnabled = true;
+            this.lst_risultati.Location = new System.Drawing.Point(26, 234);
+            this.lst_risultati.Name = "lst_risultati";
+            this.lst_risultati.Size = new System.Drawing.Size(399, 238);
+            this.lst_risultati.TabIndex = 17;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Goldenrod;
-            this.ClientSize = new System.Drawing.Size(747, 487);
+            this.ClientSize = new System.Drawing.Size(723, 487);
+            this.Controls.Add(this.lst_risultati);
             this.Controls.Add(this.btn_n8);
             this.Controls.Add(this.lbl_n3);
             this.Controls.Add(this.lbl_n2);
@@ -231,7 +229,6 @@
             this.Controls.Add(this.btn_n2);
             this.Controls.Add(this.btn_n1);
             this.Controls.Add(this.txt_n1);
-            this.Controls.Add(this.lst_risultati);
             this.Controls.Add(this.lst_saldi);
             this.Controls.Add(this.lst_conti);
             this.Controls.Add(this.lst_nomi);
@@ -247,7 +244,6 @@
         private System.Windows.Forms.ListBox lst_nomi;
         private System.Windows.Forms.ListBox lst_conti;
         private System.Windows.Forms.ListBox lst_saldi;
-        private System.Windows.Forms.ListBox lst_risultati;
         private System.Windows.Forms.TextBox txt_n1;
         private System.Windows.Forms.Button btn_n1;
         private System.Windows.Forms.Button btn_n2;
@@ -260,6 +256,7 @@
         private System.Windows.Forms.Label lbl_n2;
         private System.Windows.Forms.Label lbl_n3;
         private System.Windows.Forms.Button btn_n8;
+        private System.Windows.Forms.ListBox lst_risultati;
     }
 }
 

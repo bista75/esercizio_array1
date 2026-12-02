@@ -68,6 +68,7 @@ namespace esercizio_array1
 
                 }
                 btn_n8.Enabled = false;
+                lst_risultati.Items.Add("-------------------------");
 
             }
            
@@ -104,7 +105,8 @@ namespace esercizio_array1
 
             }
             btn_n8.Enabled = false;
-            
+            lst_risultati.Items.Add("-------------------------");
+
         }
 
         private void button3_Click(object sender, EventArgs e)
@@ -122,13 +124,14 @@ namespace esercizio_array1
             }
 
             btn_n3.Enabled = false;
+            lst_risultati.Items.Add("-------------------------");
 
         }
 
         private void btn_n4_Click(object sender, EventArgs e)
         {
             int[] saldi = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
-            double max = saldi[0];
+            int max = saldi[0];
             int indicemax = 0;
             string[] nomi = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianni", "Zeri Giulio", "Botti Maria" };
 
@@ -147,6 +150,7 @@ namespace esercizio_array1
             lst_risultati.Items.Add(nomi[indicemax]);
 
             btn_n4.Enabled = false;
+            lst_risultati.Items.Add("-------------------------");
         }
 
         private void btn_n5_Click(object sender, EventArgs e)
@@ -165,7 +169,7 @@ namespace esercizio_array1
             media = (float) totale / saldi.Length;
             lst_risultati.Items.Add(media);
             btn_n5.Enabled = false;
-
+            lst_risultati.Items.Add("-------------------------");
         }
 
         private void btn_n6_Click(object sender, EventArgs e)
@@ -201,13 +205,10 @@ namespace esercizio_array1
             {
                 lst_risultati.Items.Add(nomiCopia[i]);
             }
-
+            lst_risultati.Items.Add("-------------------------");
             btn_n6.Enabled = false;
         }
 
-        private void lst_risultati_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
+      
     }
 }
