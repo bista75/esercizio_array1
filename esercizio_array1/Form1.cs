@@ -68,10 +68,10 @@ namespace esercizio_array1
 
                 }
                 btn_n8.Enabled = false;
-                lst_risultati.Items.Add("-------------------------");
+               
 
             }
-           
+            lst_risultati.Items.Add("-------------------------");
 
         }
 
