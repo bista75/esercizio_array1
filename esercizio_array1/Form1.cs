@@ -209,6 +209,48 @@ namespace esercizio_array1
             btn_n6.Enabled = false;
         }
 
-      
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (lst_nomi.SelectedIndex > 0)
+            {
+                lst_nomi.SelectedIndex--;
+            }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            if (lst_nomi.SelectedIndex < lst_nomi.Items.Count -1)
+            {
+                lst_nomi.SelectedIndex++;
+            }
+        }
+
+        private void button3_Click_1(object sender, EventArgs e)
+        {
+            int[] saldi = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+            string[] nomi = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianni", "Zeri Giulio", "Botti Maria" };
+            string[] conti = { "11264", "99780", "00342", "03419", "34562", "09887", "02341" };
+            Random r = new Random();
+            int indice = lst_nomi.SelectedIndex;
+
+            if (indice == -1)
+            {
+                MessageBox.Show("Selezionare un cliente");
+                return;
+            }
+            if (string.IsNullOrWhiteSpace(lst_nomi.Text))
+            {
+                MessageBox.Show("Inserire un nome valido");
+                return;
+            }
+
+            string contoN = r.Next(0, 100000).ToString();
+            int saldoN = r.Next(-50000, 50001);
+            lst_nomi.Items[indice] = txt_nome.Text;
+            lst_conti.Items[indice] = contoN;
+            lst_saldi.Items[indice] = saldoN.ToString();
+
+           
+        }
     }
 }
